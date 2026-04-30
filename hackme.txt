@@ -1,0 +1,5 @@
+Name: FAKENAME
+Favorite color: BLUE
+First pet: FAKEPET
+Mothers maiden name: FAKEMAIDEN
+Elementary: FAKESCHOOL
